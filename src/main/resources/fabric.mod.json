@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "iphone5s",
+  "version": "${version}",
+  "name": "iPhone 5S",
+  "description": "Um iPhone 5S branco funcional com interface estilo iOS 7, câmera, galeria, papéis de parede e um jogo estilo Geometry Dash.",
+  "authors": ["Você"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.iphone5s.IPhoneMod"],
+    "client": ["com.example.iphone5s.client.IPhoneClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
